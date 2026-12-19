@@ -1,0 +1,11 @@
+{
+ "n_casi_dup": 3,
+ "max_sim": 0.9912108098352349,
+ "fuga_ids": 0,
+ "acc_ft_todo": 0.99,
+ "acc_ft_sin": 0.9899396378269618,
+ "acc_p1_todo": 0.786,
+ "acc_p1_sin": 0.7887323943661971,
+ "n_sin": 497,
+ "acc_ft_con": 1.0
+}

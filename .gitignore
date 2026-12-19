@@ -1,0 +1,47 @@
+# Entorno y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+.huggingface/
+.kaggle/
+kagglehub/
+.env
+*.env
+
+# Modelos y adaptadores entrenados (NO subir)
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+checkpoints/
+runs/
+wandb/
+
+# Datos crudos (NO subir). Solo se conservan los archivos de ids.
+data/*
+!data/*.json
+data/*.csv
+
+# Documentos guía usados para trabajar con los agentes (no son parte del proyecto)
+handoff-hackathon-backprop.md
+handoff-presentacion-backprop.md
+tarea-agente-*.md
+
+# Logs y pruebas de humo locales
+nohup.out
+results/*.log
+results/ft/*.log
+*smoke*
+
+# Contenido del dataset (títulos/extractos de noticias): solo local
+results/predicciones.csv
+results/ft/predicciones_ft.csv
+results/errores.txt
+results/ft/errores_ft.txt
+results/prompts_renderizados.txt

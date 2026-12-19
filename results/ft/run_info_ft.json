@@ -1,0 +1,14 @@
+{
+ "n_ejemplos": 1200,
+ "n_plan": 1200,
+ "pasos": 150,
+ "lr": 0.0001,
+ "accum": 8,
+ "T": 1.07,
+ "seg": 2216.5198047161102,
+ "mem_pico_gb": 4.057247638702393,
+ "entrenables": 16819200,
+ "mejor_paso": 150,
+ "mejor_val_loss": 0.0009669696062337607,
+ "parada_por_tiempo": false
+}

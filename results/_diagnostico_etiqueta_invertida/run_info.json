@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-19 13:28:38.605553",
+ "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+ "torch": "2.11.0+cu128",
+ "transformers": "5.27.1",
+ "peft": "0.22.0",
+ "kagglehub": "1.0.3",
+ "model_repo": "simg-un/semillero-systemone-2b",
+ "T": 1.07,
+ "amp": "torch.bfloat16",
+ "prompt_tokens": {
+  "B0": {
+   "mean": 442.98,
+   "max": 534
+  },
+  "P1": {
+   "mean": 494.98,
+   "max": 586
+  },
+  "P2": {
+   "mean": 570.98,
+   "max": 662
+  },
+  "P3": {
+   "mean": 676.98,
+   "max": 768
+  }
+ },
+ "seconds": {
+  "B0_val_eval": 170.01503992080688,
+  "P1_val_eval": 176.77520394325256,
+  "P2_val_eval": 193.44377446174622,
+  "P3_val_eval": 220.593017578125,
+  "B0_test_eval": 168.02320432662964,
+  "P1_test_eval": 172.74187850952148,
+  "P2_test_eval": 190.13862657546997,
+  "P3_test_eval": 213.6882448196411
+ },
+ "total_seconds": 1505.4189901351929,
+ "smoke": false,
+ "csv_path": "<cache de kagglehub>/datasets/saurabhshahane/fake-news-classification/versions/77/WELFake_Dataset.csv",
+ "csv_sha256": "665331424230fc452e9482c3547a6a199a2c29745ade8d236950d1d105223773",
+ "model_revision": "9747ed01866789a3a5723dd0171cff77a3d07012"
+}

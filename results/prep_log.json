@@ -1,0 +1,23 @@
+{
+ "raw_rows": 72134,
+ "after_label_na": 72134,
+ "after_min80": 71663,
+ "after_conflicting_removed": 71663,
+ "conflicting_keys": 0,
+ "after_dedup": 63280,
+ "csv_path": "<cache de kagglehub>/datasets/saurabhshahane/fake-news-classification/versions/77/WELFake_Dataset.csv",
+ "csv_sha256": "665331424230fc452e9482c3547a6a199a2c29745ade8d236950d1d105223773",
+ "split_counts": {
+  "0": {
+   "test": 1740,
+   "train": 31309,
+   "val": 1739
+  },
+  "1": {
+   "test": 1424,
+   "train": 25643,
+   "val": 1425
+  }
+ },
+ "mean_chars": 3371.729424778761
+}
